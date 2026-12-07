@@ -1,0 +1,109 @@
+/* Reset e configurações gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0f111a;
+    color: #e2e8f0;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Cabeçalho */
+header {
+    background: linear-gradient(135deg, #1a1d2d 0%, #2d1b24 100%);
+    padding: 3rem 1.5rem;
+    text-align: center;
+    border-bottom: 3px solid #e11d48; /* Destaque em vermelho rubi */
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: #ffffff;
+    margin-bottom: 0.5rem;
+}
+
+header p {
+    color: #fda4af;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+/* Conteúdo Principal */
+main {
+    max-width: 850px;
+    margin: 2.5rem auto;
+    padding: 0 1.5rem;
+    flex: 1;
+}
+
+.card {
+    background-color: #1a1d2d;
+    border-radius: 12px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    border: 1px solid #2e3248;
+}
+
+.card h2 {
+    color: #f43f5e;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+    border-left: 4px solid #f43f5e;
+    padding-left: 0.75rem;
+}
+
+.card p {
+    margin-bottom: 1rem;
+    color: #cbd5e1;
+    font-size: 1.05rem;
+}
+
+.card p:last-child {
+    margin-bottom: 0;
+}
+
+/* Tags de Tecnologias e Habilidades */
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 1.2rem;
+}
+
+.skill-tag {
+    background-color: #292d42;
+    color: #fda4af;
+    padding: 0.4rem 0.9rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    border: 1px solid #e11d48;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    background-color: #090a0f;
+    color: #64748b;
+    font-size: 0.9rem;
+    border-top: 1px solid #1e293b;
+}
+
+/* Responsividade para celulares */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.8rem;
+    }
+    .card {
+        padding: 1.5rem;
+    }
+}
