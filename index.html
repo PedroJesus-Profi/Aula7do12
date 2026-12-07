@@ -3,62 +3,78 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Trajetória de Pedro | Portfólio & TCC</title>
-    <!-- Link conectando o arquivo CSS externo -->
+    <title>Pedro | Desenvolvedor & Sound Designer</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <h1>Página Inicial de Pedro</h1>
-        <p>Técnico em Desenvolvimento de Sistemas • Desenvolvedor Front-End & Áudio para Jogos</p>
-    </header>
-
-    <main>
-        <!-- Seção sobre a jornada -->
-        <section class="card">
-            <h2>Minha Trajetória</h2>
-            <p>
-                Meu terceiro ano no curso técnico em <strong>Desenvolvimento de Sistemas</strong> foi o momento em que tudo se conectou. Nos anos anteriores, aprendi a lógica de programação e os fundamentos, mas no último ano o foco total foi construir soluções completas.
+    <div class="container">
+        <!-- Cabeçalho lateral / superior -->
+        <header class="profile-header">
+            <div class="badge">Disponível para Estágio / Júnior</div>
+            <h1>Pedro</h1>
+            <p class="subtitle">Técnico em Desenvolvimento de Sistemas</p>
+            <p class="bio-short">
+                Focado em desenvolvimento web e criação de experiências sonoras interativas.
             </p>
-            <p>
-                Durante essa jornada, aprendi na prática a trabalhar com versionamento usando Git em equipe, lidar com prazos reais e solucionar problemas complexos no dia a dia do desenvolvimento.
-            </p>
-        </section>
+        </header>
 
-        <!-- Seção destaque do TCC -->
-        <section class="card">
-            <h2>Destaque: TCC - Vila Pedra Rubra</h2>
-            <p>
-                O maior projeto do curso foi o meu Trabalho de Conclusão de Curso (TCC), onde desenvolvemos um sistema completo para o nosso jogo chamado <strong>Vila Pedra Rubra</strong>.
-            </p>
-            <p>
-                No projeto, atuei principalmente na criação e implementação de trilhas sonoras, efeitos sonoros e ambiência, integrando tudo com tecnologias web modernas.
-            </p>
+        <!-- Conteúdo em formato de Linha do Tempo -->
+        <main class="timeline">
+            
+            <article class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="step-label">01 • Formação Técnica</span>
+                    <h2>A Conexão dos Fundamentos</h2>
+                    <p>
+                        Meu terceiro ano no curso técnico em <strong>Desenvolvimento de Sistemas</strong> foi o momento em que tudo se conectou. Nos anos anteriores, aprendi a lógica de programação e os fundamentos, mas no último ano o foco total foi construir soluções completas.
+                    </p>
+                    <p>
+                        Na prática, aprendi a utilizar <strong>Git em equipe</strong>, lidar com prazos reais e corrigir erros no dia a dia do desenvolvimento.
+                    </p>
+                </div>
+            </article>
 
-            <!-- Etiquetas de tecnologias -->
-            <div class="skills-container">
-                <span class="skill-tag">HTML5</span>
-                <span class="skill-tag">CSS3</span>
-                <span class="skill-tag">JavaScript</span>
-                <span class="skill-tag">Git & GitHub</span>
-                <span class="skill-tag">Sound Design</span>
-                <span class="skill-tag">Trabalho em Equipe</span>
-            </div>
-        </section>
+            <article class="timeline-item highlight">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="step-label">02 • Projeto Principal (TCC)</span>
+                    <h2>Vila Pedra Rubra</h2>
+                    <p>
+                        O maior destaque do curso foi o meu Trabalho de Conclusão de Curso, onde desenvolvemos um sistema completo para o nosso jogo chamado <strong>Vila Pedra Rubra</strong>.
+                    </p>
+                    <p>
+                        Atuei principalmente na criação e implementação de músicas, efeitos sonoros e ambiência, integrando o áudio ao sistema por meio de tecnologias web.
+                    </p>
+                    
+                    <div class="tech-list">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                        <span>Git</span>
+                        <span>Áudio & Trilhas</span>
+                    </div>
+                </div>
+            </article>
 
-        <!-- Seção de objetivo profissional -->
-        <section class="card">
-            <h2>Próximos Passos</h2>
-            <p>
-                Hoje, me sinto preparado e motivado para aplicar essa base técnica sólida e minha facilidade de aprendizado em uma oportunidade de <strong>estágio</strong> ou <strong>desenvolvedor júnior</strong>.
-            </p>
-        </section>
-    </main>
+            <article class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="step-label">03 • Objetivo Atual</span>
+                    <h2>Pronto para o Próximo Desafio</h2>
+                    <p>
+                        Hoje me sinto preparado para aplicar essa base técnica sólida e minha facilidade de aprendizado em uma oportunidade como <strong>desenvolvedor júnior</strong> ou <strong>estagiário</strong>.
+                    </p>
+                </div>
+            </article>
 
-    <footer>
-        <p>Desenvolvido por Pedro • Projeto de Portfólio & TCC</p>
-    </footer>
+        </main>
+
+        <footer>
+            <p>© 2026 Pedro • Desenvolvido com HTML & CSS</p>
+        </footer>
+    </div>
 
 </body>
 </html>
